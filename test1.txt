@@ -1,0 +1,5 @@
+func calculate(x : integer) => integer {
+    local result : integer;
+    /*result := x + 10;
+    return (result);*/
+} 

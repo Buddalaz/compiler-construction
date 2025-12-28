@@ -1,0 +1,24 @@
+# Generated Code
+# Three-Address Code (TAC) Format
+
+.data
+
+.text
+.globl main
+
+    # Program starts here
+
+    # Function definition
+calculate:
+    # Function prologue
+    push $fp
+    $fp = $sp
+    $sp = $sp - 16
+    # Local variable declaration
+    # local result : integer
+    # Function epilogue
+    $sp = $fp
+    pop $fp
+    return
+
+    # Program ends

@@ -1,0 +1,8 @@
+func test() => integer {
+	local x : integer;
+	x := 5;
+	return(x);
+}
+EOF
+
+

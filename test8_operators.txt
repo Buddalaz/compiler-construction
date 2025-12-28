@@ -1,0 +1,20 @@
+func testOperators(a: integer, b: float) => void {
+        local result: integer;
+        local comparison: integer;
+        
+        // Arithmetic operators
+        result := a + 5 - 3 * 2 / 1;
+        
+        // Relational operators
+        if(a == 5) then write(1);;
+        if(a <> b) then write(2);;
+        if(a < 10) then write(3);;
+        if(a > 0) then write(4);;
+        if(a <= 100) then write(5);;
+        if(a >= -100) then write(6);;
+        
+        // Logical operators
+        if(a > 0 and b < 10.0) then write(7);;
+        if(a < 0 or b > 100.0) then write(8);;
+        if(not (a == 0)) then write(9);;
+};

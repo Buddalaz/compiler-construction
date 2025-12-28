@@ -1,0 +1,10 @@
+// Empty implementation
+implement EmptyImpl {
+};
+// Function with no parameters 
+func noParams() => void {
+};
+// Nested expressions
+func complexExpr() => integer {
+    return((((1 + 2) * 3) - 4) / 5);
+};

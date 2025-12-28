@@ -1,0 +1,15 @@
+func processNumbers(arr: integer[]) => void {
+    local i: integer;
+    local sum: integer;
+    i := 0;
+    sum := 0;
+    while(i < 10) {
+        if(arr[i] > 0) then {
+            sum := sum + arr[i];
+        } else {
+            write(arr[i]);
+        };
+        i := i + 1;
+    };
+    return(sum);
+};

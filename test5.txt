@@ -1,0 +1,26 @@
+class Matrix {
+    private attribute data: float[][];
+    private attribute rows: integer;
+    private attribute cols: integer;
+    
+    public constructor(r: integer, c: integer) {
+        rows := r;
+        cols := c;
+    };
+    
+    public func getElement(i: integer, j: integer) => float {
+        if(i >= 0 and i < rows and j >= 0 and j < cols) then {
+            return(self.data[i][j]);
+        } else {
+            return(0.0);
+        };
+    };
+};
+
+func main() => void {
+    local m: Matrix;
+    local value: float;
+    m := Matrix(3, 3);
+    value := m.getElement(1, 2);
+    write(value);
+};

@@ -1,0 +1,5 @@
+func calculateArea(radius: float) => float {
+    local result: float;
+    result := 3.14 * radius * radius;
+    return(result);
+};

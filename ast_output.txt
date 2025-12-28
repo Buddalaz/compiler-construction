@@ -1,0 +1,6 @@
+ABSTRACT SYNTAX TREE
+====================
+
+PROGRAM (line 5)
+  LIST (line 5)
+    FUNC_DEF [calculate] (line 1)

@@ -1,0 +1,9 @@
+func arrayTest() => void {
+        local numbers: integer[10];
+        local matrix: float[][];
+        local i: integer;
+        
+        numbers[0] := 1;
+        numbers[i + 1] := numbers[i] * 2;
+        matrix[1][2] := 3.14;
+};

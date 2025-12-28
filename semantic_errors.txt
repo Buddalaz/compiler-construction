@@ -1,0 +1,18 @@
+SEMANTIC ANALYSIS REPORT
+========================
+
+
+========== SUMMARY ==========
+Total Errors: 0
+Total Warnings: 0
+=============================
+
+
+========== SYMBOL TABLE ==========
+Scope: global (GLOBAL)
+  calculate       | Function    | void       -> integer (params:1) | Line 1
+  Scope: calculate (FUNCTION)
+    x               | Parameter   | integer    | Line 1
+    result          | Variable    | integer    | Line 2
+==================================
+

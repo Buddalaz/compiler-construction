@@ -1,0 +1,22 @@
+Derivation Steps:
+================
+Step 1: type → integer
+Step 2: arraySizeList → ε
+Step 3: fParamsTailList → ε
+Step 4: fParams → id : type arraySizeList fParamsTailList
+Step 5: type → integer
+Step 6: returnType → type
+Step 7: funcHead → func id ( fParams ) => returnType
+Step 8: type → integer
+Step 9: arraySizeList → ε
+Step 10: varDecl → id : type arraySizeList ;
+Step 11: localVarDecl → local varDecl
+Step 12: varDeclOrStmt → localVarDecl
+Step 13: varDeclOrStmtList → ε
+Step 14: varDeclOrStmtList → varDeclOrStmt varDeclOrStmtList
+Step 15: funcBody → { varDeclOrStmtList }
+Step 16: funcDef → funcHead funcBody
+Step 17: classOrImplOrFunc → funcDef
+Step 18: classOrImplOrFuncList → ε
+Step 19: classOrImplOrFuncList → classOrImplOrFunc classOrImplOrFuncList
+Step 20: prog → classOrImplOrFuncList

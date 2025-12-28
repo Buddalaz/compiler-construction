@@ -1,0 +1,9 @@
+// This is a line comment
+class CommentTest {
+        /* This is a block comment 
+              spanning multiple lines */
+        public func test() => void {
+                local x: integer; // Another line comment 
+                x := 42; /* inline block comment */
+        };
+};

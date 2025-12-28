@@ -1,0 +1,9 @@
+implement Calculator {
+    func add(a: integer, b: integer) => integer {
+        return(a + b);
+    }
+    
+    func multiply(a: float, b: float) => float {
+        return(a * b);
+    }
+};
